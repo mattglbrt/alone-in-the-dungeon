@@ -9,3 +9,14 @@
 # Inheritance campaign removed 2026-11-17; its series page was live.
 /series/inheritance /series/ 301
 /series/inheritance/ /series/ 301
+
+# Convergence (Dolmenwood) campaign removed 2026-11-29. Thorek and Rollo's
+# vignettes stay live at their old URLs; the other three go to /stories/.
+/series/convergence /series/ 301
+/series/convergence/ /series/ 301
+/stories/convergence-eloryn-vale /stories/ 301
+/stories/convergence-eloryn-vale/ /stories/ 301
+/stories/convergence-garreth-vale /stories/ 301
+/stories/convergence-garreth-vale/ /stories/ 301
+/stories/convergence-triste /stories/ 301
+/stories/convergence-triste/ /stories/ 301
