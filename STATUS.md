@@ -12,7 +12,9 @@ Every other post is deleted and redirected. That covers Thorek, Rollo, Rolling U
 Matt wants to start posting again. Nothing is in flight in code.
 
 ## Next (ranked)
-1. **Finish the Journey to Hommlet draft** (`posts/journey-to-hommlet/`, `draft: true`, a `guides` post). Matt is adapting ToEE to OD&D as a solo campaign on the Outdoor Survival board, starting with T0. Waiting on Matt's intro, a photo of the board, the journey write-up, and his own account of how he solos it. Claude drafted the "How does one person run all of this?" section; Matt will replace it with how he actually does it. Possible spin-off: a standalone guide on soloing the old modules.
+1. **Finish the Journey to Hommlet draft** (`posts/journey-to-hommlet/`, `draft: true`, a `guides` post). It covers the metagame of adapting ToEE (T0 onward) to Original D&D as a solo campaign on the Outdoor Survival board: why OD&D, how Matt is converting the module, and the map placements, which are done. Waiting on Matt's text for "Why Original D&D" and "Adapting the module", plus a board photo.
+   - **Then an Original D&D actual-play series** (Matt, 12-15). Create the series entry when the first session post exists. Series have no `draft` flag, so an entry made early shows as an empty series on the live site. Link it from the Hommlet post.
+   - **Spin-off guide drafted:** `posts/how-to-solo-the-old-modules/` (`draft: true`). Claude wrote it; Matt will rewrite it with how he actually solos.
 2. **New Thorek and Rollo stories.** Matt is writing new ones for a game system he hasn't picked yet. When the text arrives, post them as `stories` vignettes at clean slugs (`/stories/thorek-duskworn/`, `/stories/rollo/`). If the old `convergence-*` slugs are reused instead, drop their redirects in `public/_redirects`. Add a series if they belong to a campaign.
 3. **Substack subscribe button.** It points at the Alone in the Dungeon publication and needs that URL from Matt (setup is on his Wed 12-16 planner). First issue Tue 19 Jan 2027.
 4. **When the first videos exist** (regular publishing from the week of Mon 4 Jan 2027):
