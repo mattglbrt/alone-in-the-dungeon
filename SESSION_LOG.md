@@ -6,7 +6,7 @@ Append-only. **Newest entry first.**
 
 ## 2026-12-15 — Site cut to Shadowdark and Kal Arath; Thorek and Rollo removed
 
-Two commits, both pushed (Netlify deploys `main`): `cc473eb` and `c81d2a3`. No HANDOFF.md.
+Content commits, all pushed (Netlify deploys `main`): `cc473eb`, `c81d2a3` and `bdf97aa` (Borb). No HANDOFF.md.
 
 ### What changed
 - **Thorek and Rollo's vignettes removed** (`cc473eb`). Matt: "im not going going to usethe rollo and thorke stories as they are". Both posts deleted along with `posts/fractured-isles/`. The story URLs 301 to `/stories/`, and the now-empty `fractured-isles` and `rollo` tag pages 301 to `/tags/`. Links to them in the Tarot and Rolling Up Thorek posts were unlinked, with the text kept.
@@ -19,6 +19,8 @@ Two commits, both pushed (Netlify deploys `main`): `cc473eb` and `c81d2a3`. No H
 
 ### Borb: no follow-up campaign
 Matt: "no follow up campaign for borb we can edit the sit to remove that and just talk about the one shot session". Removed the essay's "Borb isn't done" section along with its TODO. Cut Borb's character page after the one-shot, dropping the Ravenmere sequel hooks (the ghost's conditions, Victor, the priest of Gede), and shortened his `note` to "Holds the Ravenmere signet ring."
+
+Matt then added: "im goin to reuse borb as a magic user in my upcoming campaign though but it wont be the same dude". That's a new character with the same name. The existing `/characters/borb/` page stays as the one-shot witch, and the new Borb will need his own slug (noted in STATUS, `75b3593`).
 
 ### Still open
 - `/reviews/` is now empty ("No reviews yet.") but still in the nav.
