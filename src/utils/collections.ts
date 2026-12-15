@@ -169,7 +169,13 @@ export async function getPostsBySystem(slug: string): Promise<Post[]> {
   return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 
+// Tags whose display label can't be derived from the URL-safe slug.
+const TAG_LABELS: Record<string, string> = {
+  odnd: 'OD&D',
+};
+
 export function tagToLabel(tag: string): string {
+  if (TAG_LABELS[tag]) return TAG_LABELS[tag];
   return tag.replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
 }
 
