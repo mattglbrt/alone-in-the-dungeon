@@ -1,14 +1,13 @@
 # STATUS — Alone in the Dungeon · updated 2026-12-15
 
 ## Now
-Live and deployed. **The site is cut to Shadowdark and Kal Arath for now** (Matt, 12-15), plus the Tarot post, which Matt kept. Live content:
+Live and deployed. **The site is cut to Shadowdark and Kal Arath for now** (Matt, 12-15), and nothing else. Live content:
 - Kal Arath sessions 1–4
 - Shadowdark sessions 1–2
 - The Shadowdark essay
-- The Tarot guide
 - All characters: six Shadowdark, plus Borb
 
-Every other post is deleted and redirected. That covers Thorek, Rollo, Rolling Up Thorek, both Appendix N posts, the Mausritter guide and the Three Hearts review. The copy keeps the wider scope (solo first, then TTRPGs and the hobby).
+Every other post is deleted and redirected. That covers Thorek, Rollo, Rolling Up Thorek, the Tarot guide, both Appendix N posts, the Mausritter guide and the Three Hearts review. The copy keeps the wider scope (solo first, then TTRPGs and the hobby).
 
 Matt wants to start posting again. Nothing is in flight in code.
 
@@ -28,9 +27,10 @@ Matt wants to start posting again. Nothing is in flight in code.
 - **Borb comes back as a different character.** Matt will reuse the name for a magic user in his upcoming campaign: "it wont be the same dude". The current `/characters/borb/` page is the one-shot dwarf witch. The new Borb needs a different slug (e.g. `borb-<campaign>`), or a decision to replace the old page.
 - **Not decided:** the mix of solo to general content. Matt decides Sun 3 Jan 2027.
 - **Goal:** the first 100 subscribers on the YouTube channel, and the same on the KDM channel.
-- `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`.
+- `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`, Tarot at the commit before its removal.
 
 ## Recently done
+- 12-15 — **Tarot post removed** (Matt). Its URL, `/systems/dolmenwood-ose/` and 5 empty tag pages 301 to their section indexes. That was the last of the Dolmenwood and Convergence material.
 - 12-15 — **No Borb campaign** (Matt). The essay's "Borb isn't done" section and its TODO are removed, and Borb's character page ends at the one-shot (sequel hooks cut).
 - 12-15 — **Cut to Shadowdark and Kal Arath** (`c81d2a3`, pushed). Five posts removed. Their URLs, `/systems/mausritter/` and 13 empty tag pages 301 to their section indexes.
 - 12-15 — **Thorek and Rollo removed** (`cc473eb`, pushed). Their URLs 301 to `/stories/`.
@@ -43,7 +43,6 @@ Matt wants to start posting again. Nothing is in flight in code.
 - **Footer byline:** "A Matt Gilbert joint." links to mattglbrt.com.
 
 ## Open questions
-- **`/reviews/` is empty** ("No reviews yet.") but still in the nav. Hide it until there's a review?
-- **The Tarot post still describes the Convergence party** (Thorek, Rollo, Eloryn, Triste, Garreth; "The Party Converges"; "Thorek already has his Dolmenwood sheet"). Reword it to fit the new stories, or leave it as a period piece?
+- **`/reviews/` and `/guides/` are empty** but still in the nav. Hide them until they have posts?
 - **Borb's level 3 and AC 8 are Claude inferences.** Confirm them.
 - **The homepage schema description says "tips, and vlogs"** before either exists. Trim it if December doesn't deliver.

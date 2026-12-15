@@ -22,9 +22,11 @@ Matt: "no follow up campaign for borb we can edit the sit to remove that and jus
 
 Matt then added: "im goin to reuse borb as a magic user in my upcoming campaign though but it wont be the same dude". That's a new character with the same name. The existing `/characters/borb/` page stays as the one-shot witch, and the new Borb will need his own slug (noted in STATUS, `75b3593`).
 
+### Tarot post removed
+Matt: "you can just remove the tarot post from the site now actually" (this reverses keeping it earlier in the session). Deleted it. Its URL, `/systems/dolmenwood-ose/` and the now-empty `book-of-antithesis`, `character-creation`, `convergence`, `dolmenwood` and `tarot` tag pages 301 to their section indexes. No Dolmenwood or Convergence material is left on the site. `/guides/` is now empty as well.
+
 ### Still open
-- `/reviews/` is now empty ("No reviews yet.") but still in the nav.
-- The Tarot post still describes the Convergence party (Thorek, Rollo, Eloryn, Triste, Garreth; "The Party Converges").
+- `/reviews/` and `/guides/` are now empty ("No reviews yet.") but still in the nav.
 
 ---
 
