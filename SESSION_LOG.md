@@ -4,6 +4,25 @@ Append-only. **Newest entry first.**
 
 ---
 
+## 2026-12-15 — Site cut to Shadowdark and Kal Arath; Thorek and Rollo removed
+
+Two commits, both pushed (Netlify deploys `main`): `cc473eb` and `c81d2a3`. No HANDOFF.md.
+
+### What changed
+- **Thorek and Rollo's vignettes removed** (`cc473eb`). Matt: "im not going going to usethe rollo and thorke stories as they are". Both posts deleted along with `posts/fractured-isles/`. The story URLs 301 to `/stories/`, and the now-empty `fractured-isles` and `rollo` tag pages 301 to `/tags/`. Links to them in the Tarot and Rolling Up Thorek posts were unlinked, with the text kept.
+- **Everything that isn't Shadowdark or Kal Arath removed** (`c81d2a3`). Matt: "remove anything thats not shadowdark or kalarath story or content wise for now defintiely remove the fractured isles material", **keeping the Tarot post**. Deleted: Dolmenwood Appendix N, D&D Appendix N, the Mausritter scale guide, Rolling Up Thorek Duskworn and the Three Hearts and Three Lions review. Their URLs, `/systems/mausritter/` and 13 tag pages that were left empty 301 to their section indexes. I found them by diffing the built `dist/` page list before and after. The Tarot post's link to Rolling Up Thorek became plain text.
+- **Kept:** Kal Arath sessions 1–4, Shadowdark sessions 1–2 (session 3 is still a draft), the Shadowdark essay, the Tarot post, and all characters (six Shadowdark, plus Borb).
+- I pasted the original Thorek and Rollo texts into the chat for Matt to read. They're recoverable from `cc473eb^`.
+
+### Decisions
+- Matt will write **new Thorek and Rollo stories for a different game system (not chosen yet)**. Suggested clean slugs `/stories/thorek-duskworn/` and `/stories/rollo/`. If the old `convergence-*` slugs are reused instead, remove their redirects.
+
+### Still open
+- `/reviews/` is now empty ("No reviews yet.") but still in the nav.
+- The Tarot post still describes the Convergence party (Thorek, Rollo, Eloryn, Triste, Garreth; "The Party Converges").
+
+---
+
 ## 2026-11-29 — Convergence (Dolmenwood) campaign removed; Thorek and Rollo kept for the Fractured Isles
 
 One commit, `9c9b465`, pushed and live (Netlify deploy verified with curl).
