@@ -25,6 +25,7 @@ Matt wants to start posting again. Nothing is in flight in code.
 —
 
 ## Notes
+- **Borb comes back as a different character.** Matt will reuse the name for a magic user in his upcoming campaign: "it wont be the same dude". The current `/characters/borb/` page is the one-shot dwarf witch. The new Borb needs a different slug (e.g. `borb-<campaign>`), or a decision to replace the old page.
 - **Not decided:** the mix of solo to general content. Matt decides Sun 3 Jan 2027.
 - **Goal:** the first 100 subscribers on the YouTube channel, and the same on the KDM channel.
 - `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`.
