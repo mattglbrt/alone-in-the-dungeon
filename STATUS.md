@@ -19,8 +19,7 @@ Matt wants to start posting again. Nothing is in flight in code.
    - Hobby tips go in as `hobby` posts and the kit remake as a `guides` post, all `format: video`.
    - KDM videos go in as live-play posts with `system: Kingdom Death: Monster`.
    - Decide then: a `/vlogs/` section, and whether Hobby moves to the top nav.
-4. **The Borb solo campaign.** Create a new series once Matt has the name and first session. Attach Borb's sheet and fill in the essay link (`shadowdark-repaired-something-in-me/index.mdx:77` TODO).
-5. **Shadowdark session 3** is still a frontmatter-only draft.
+4. **Shadowdark session 3** is still a frontmatter-only draft.
 
 ## Blockers
 —
@@ -31,6 +30,7 @@ Matt wants to start posting again. Nothing is in flight in code.
 - `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`.
 
 ## Recently done
+- 12-15 — **No Borb campaign** (Matt). The essay's "Borb isn't done" section and its TODO are removed, and Borb's character page ends at the one-shot (sequel hooks cut).
 - 12-15 — **Cut to Shadowdark and Kal Arath** (`c81d2a3`, pushed). Five posts removed. Their URLs, `/systems/mausritter/` and 13 empty tag pages 301 to their section indexes.
 - 12-15 — **Thorek and Rollo removed** (`cc473eb`, pushed). Their URLs 301 to `/stories/`.
 - 11-29 — Convergence removed (`9c9b465`).

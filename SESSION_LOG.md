@@ -17,6 +17,9 @@ Two commits, both pushed (Netlify deploys `main`): `cc473eb` and `c81d2a3`. No H
 ### Decisions
 - Matt will write **new Thorek and Rollo stories for a different game system (not chosen yet)**. Suggested clean slugs `/stories/thorek-duskworn/` and `/stories/rollo/`. If the old `convergence-*` slugs are reused instead, remove their redirects.
 
+### Borb: no follow-up campaign
+Matt: "no follow up campaign for borb we can edit the sit to remove that and just talk about the one shot session". Removed the essay's "Borb isn't done" section along with its TODO. Cut Borb's character page after the one-shot, dropping the Ravenmere sequel hooks (the ghost's conditions, Victor, the priest of Gede), and shortened his `note` to "Holds the Ravenmere signet ring."
+
 ### Still open
 - `/reviews/` is now empty ("No reviews yet.") but still in the nav.
 - The Tarot post still describes the Convergence party (Thorek, Rollo, Eloryn, Triste, Garreth; "The Party Converges").
