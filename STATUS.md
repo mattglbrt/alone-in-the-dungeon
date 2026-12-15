@@ -12,13 +12,14 @@ Every other post is deleted and redirected. That covers Thorek, Rollo, Rolling U
 Matt wants to start posting again. Nothing is in flight in code.
 
 ## Next (ranked)
-1. **New Thorek and Rollo stories.** Matt is writing new ones for a game system he hasn't picked yet. When the text arrives, post them as `stories` vignettes at clean slugs (`/stories/thorek-duskworn/`, `/stories/rollo/`). If the old `convergence-*` slugs are reused instead, drop their redirects in `public/_redirects`. Add a series if they belong to a campaign.
-2. **Substack subscribe button.** It points at the Alone in the Dungeon publication and needs that URL from Matt (setup is on his Wed 12-16 planner). First issue Tue 19 Jan 2027.
-3. **When the first videos exist** (regular publishing from the week of Mon 4 Jan 2027):
+1. **Finish the Journey to Hommlet draft** (`posts/journey-to-hommlet/`, `draft: true`, a `guides` post). Matt is adapting ToEE to OD&D as a solo campaign on the Outdoor Survival board, starting with T0. Waiting on Matt's intro, a photo of the board, the journey write-up, and his own account of how he solos it. Claude drafted the "How does one person run all of this?" section; Matt will replace it with how he actually does it. Possible spin-off: a standalone guide on soloing the old modules.
+2. **New Thorek and Rollo stories.** Matt is writing new ones for a game system he hasn't picked yet. When the text arrives, post them as `stories` vignettes at clean slugs (`/stories/thorek-duskworn/`, `/stories/rollo/`). If the old `convergence-*` slugs are reused instead, drop their redirects in `public/_redirects`. Add a series if they belong to a campaign.
+3. **Substack subscribe button.** It points at the Alone in the Dungeon publication and needs that URL from Matt (setup is on his Wed 12-16 planner). First issue Tue 19 Jan 2027.
+4. **When the first videos exist** (regular publishing from the week of Mon 4 Jan 2027):
    - Hobby tips go in as `hobby` posts and the kit remake as a `guides` post, all `format: video`.
    - KDM videos go in as live-play posts with `system: Kingdom Death: Monster`.
    - Decide then: a `/vlogs/` section, and whether Hobby moves to the top nav.
-4. **Shadowdark session 3** is still a frontmatter-only draft.
+5. **Shadowdark session 3** is still a frontmatter-only draft.
 
 ## Blockers
 —
