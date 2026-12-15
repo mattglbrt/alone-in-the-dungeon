@@ -1,0 +1,32 @@
+---
+/*
+  eBay Partner Network affiliate link to an eBay search.
+  Usage in MDX:
+    import EbayLink from '../../../components/EbayLink.astro';
+    <EbayLink q="outdoor survival avalon hill" post="journey-to-hommlet">Outdoor Survival</EbayLink>
+  `post` becomes the EPN customid (aitd-<post>) so sales report per post.
+  Every post using this still needs a disclosure line near the links.
+*/
+interface Props {
+  q: string;
+  post: string;
+}
+const { q, post } = Astro.props;
+
+const CAMPAIGN_ID = '5339283517';
+const params = new URLSearchParams({
+  _nkw: q,
+  mkcid: '1',
+  mkrid: '711-53200-19255-0',
+  siteid: '0',
+  campid: CAMPAIGN_ID,
+  customid: `aitd-${post}`,
+  toolid: '10001',
+  mkevt: '1',
+});
+const href = `https://www.ebay.com/sch/i.html?${params}`;
+const tip =
+  'Affiliate link: if you buy through it, the site earns a small commission at no extra cost to you. Thanks for the support.';
+---
+
+<a href={href} rel="sponsored nofollow noopener" target="_blank" title={tip}><slot /></a>

@@ -33,6 +33,7 @@ Matt wants to start posting again. Nothing is in flight in code.
 - `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`, Tarot at the commit before its removal.
 
 ## Recently done
+- 12-15 — **Affiliate setup** (eBay Partner Network). New `/affiliate-disclosure/` page, linked in the footer. Terms and Privacy updated (dated 15 Dec 2026). `components/EbayLink.astro` builds tracked eBay search links with a hover tooltip; each post using it still needs its own disclosure line.
 - 12-15 — **Tarot post removed** (Matt). Its URL, `/systems/dolmenwood-ose/` and 5 empty tag pages 301 to their section indexes. That was the last of the Dolmenwood and Convergence material.
 - 12-15 — **No Borb campaign** (Matt). The essay's "Borb isn't done" section and its TODO are removed, and Borb's character page ends at the one-shot (sequel hooks cut).
 - 12-15 — **Cut to Shadowdark and Kal Arath** (`c81d2a3`, pushed). Five posts removed. Their URLs, `/systems/mausritter/` and 13 empty tag pages 301 to their section indexes.
