@@ -4,6 +4,30 @@ Append-only. **Newest entry first.**
 
 ---
 
+## 2026-12-16 — Journey to Hommlet draft (ToEE in OD&D); eBay affiliate setup live
+
+This entry continues the 12-15 session (see the entry below). Commits: `e8b1a9e`, `9a86c20`, `6ef367f`, `32d1261` (drafts) and `4f6fe9a` (affiliate, live). All pushed.
+
+### Journey to Hommlet (draft, not published)
+- Matt is adapting the **Temple of Elemental Evil to OD&D as a solo campaign on the Outdoor Survival board**, starting with T0 Journey to Hommlet (Greyhawk Grognard, linked and cited). New `guides` post, `posts/journey-to-hommlet/` with `draft: true`, system `Original Dungeons & Dragons` (spelled out so the slug stays clean).
+- Matt's map placement notes (Verbobonc, Hommlet, the Moathouse, Nulb, the Temple) went in nearly verbatim under "Putting the campaign on the board".
+- Matt's direction: "lets talk aobut the metagame of adapting it to original dnd why I chose that, and how I am doing it." The post is structured as **Why Original D&D** / **Adapting the module** (both TODOs for Matt, with prompts) / the board placements / Getting to Hommlet / links.
+- A Claude-drafted "how does one person run all of this" section came from a message Matt meant for another session. He chose to keep it as a separate guide: `posts/how-to-solo-the-old-modules/` (`draft: true`), for Matt to rewrite with his real method.
+- Matt: "then we will have an original dungeons and dragons series where I post the actual play." The series is not created yet: series entries have no draft flag and would show live empty.
+- **OD&D tag:** slug `odnd`, displayed as "OD&D" through a new `TAG_LABELS` map in `utils/collections.ts`, because `&` would break `/tags/` URLs.
+- **Unverified:** the Greyhawk Grognard page refused connections, so the post names no T0 author or description.
+
+### Affiliate setup (live, `4f6fe9a`)
+- Matt's eBay Partner Network campaign ID is 5339283517 (also in Claude's memory).
+- `src/components/EbayLink.astro` builds an eBay search link with the campaign ID, `customid=aitd-<post>`, `rel="sponsored nofollow"` and a `title` tooltip (Matt asked for one: "an affiliate link that helps support the site"). The Hommlet draft uses it for Outdoor Survival, plus a disclosure line.
+- New `/affiliate-disclosure/` page, linked in the footer. The Terms "Review copies and affiliate links" section and a new Privacy "Affiliate links" section were updated, both dated 15 December 2026. Matt approved the wording ("these are good") and said to push but not publish the post. Verified live with curl: the disclosure page returns 200, and both drafts return 404.
+
+### Still open
+- Hommlet: Matt's "why" and "how" text, a board photo, whether "Getting to Hommlet" moves to the first session post.
+- The Guides index intro (and the About page's Guides line) still promise "Appendix N indexes".
+
+---
+
 ## 2026-12-15 — Site cut to Shadowdark and Kal Arath; Thorek and Rollo removed
 
 Content commits, all pushed (Netlify deploys `main`): `cc473eb`, `c81d2a3` and `bdf97aa` (Borb). No HANDOFF.md.
