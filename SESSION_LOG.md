@@ -4,6 +4,20 @@ Append-only. **Newest entry first.**
 
 ---
 
+## 2026-12-16 (later) — Hommlet: "Why Original D&D" written and edited
+
+### What happened
+- Matt wrote the **"Why Original D&D"** section of `posts/journey-to-hommlet/index.mdx` as a first draft ("i jus vomitted words out"), then asked for substantial editing into "a coherent and tight post".
+- Claude restructured it, kept Matt's voice and cut it by about 30%. The new order is: the forever campaign and the Dec 31 ruleset deadline / **How I got here** (Warhammer burnout, DIY, the 3.0 and Basic Fantasy years, Mordheim, YouTube) / **Why not modern D&D** (bullets for 5.5, 4e, 3.x and 2e) / **Why the little brown books** (the three LBBs plus Greyhawk and Eldritch Wizardry).
+- Cut: "dick stomping", "total degenerate", "Ok what was I talking about." Kept one "our own shit". Names and spelling fixed (Mörk Borg, Dragonbane, Crown & Skull, General's Handbook, WotC).
+- Claude's interpretations, flagged to Matt: the teen-years Chainmail is WotC's 2001 miniatures game, while "give Chainmail a real shot" means the 1971 rules; "Druid handbook" means the 2e *Complete Druid's Handbook*; the bridge line "I get to fill the gaps myself" is Claude's.
+- Matt then edited the file himself. He added a bulleted list of reasons near the top (DIY, solo with a D&D feel, emergent play, rulings over rules that the kids can learn, wargame roots) and folded the "rules shopping" paragraph into How I got here. His edits stand as the current text.
+
+### Still open
+- "Adapting the module" text, board photo, "Getting to Hommlet". Matt said not to publish it yet.
+
+---
+
 ## 2026-12-16 — Journey to Hommlet draft (ToEE in OD&D); eBay affiliate setup live
 
 This entry continues the 12-15 session (see the entry below). Commits: `e8b1a9e`, `9a86c20`, `6ef367f`, `32d1261` (drafts) and `4f6fe9a` (affiliate, live). All pushed.
