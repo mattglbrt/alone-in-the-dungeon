@@ -12,7 +12,7 @@ Every other post is deleted and redirected. That covers Thorek, Rollo, Rolling U
 Matt is posting again. Up next is an **Original D&D solo campaign** (ToEE on the Outdoor Survival board), beginning with the Journey to Hommlet post, which is a draft. **eBay affiliate links are live** (`/affiliate-disclosure/`, `EbayLink` component).
 
 ## Next (ranked)
-1. **Finish the Journey to Hommlet draft** (`posts/journey-to-hommlet/`, `draft: true`, a `guides` post). It covers the metagame of adapting ToEE (T0 onward) to Original D&D as a solo campaign on the Outdoor Survival board: why OD&D, how Matt is converting the module, and the map placements, which are done. Waiting on Matt's text for "Why Original D&D" and "Adapting the module", plus a board photo. Matt said not to publish it yet. The Outdoor Survival eBay affiliate link and the disclosure line are already in.
+1. **Finish the Journey to Hommlet draft** (`posts/journey-to-hommlet/`, `draft: true`, a `guides` post). **"Why Original D&D" is now written** (Matt's text, edited 12-16). Still waiting on Matt for **"Adapting the module"**, a board photo and "Getting to Hommlet". The map placements are done. Matt said not to publish it yet.
    - **Then an Original D&D actual-play series** (Matt, 12-15). Create the series entry when the first session post exists. Series have no `draft` flag, so an entry made early shows as an empty series on the live site. Link it from the Hommlet post.
    - **Spin-off guide drafted:** `posts/how-to-solo-the-old-modules/` (`draft: true`). Claude wrote it; Matt will rewrite it with how he actually solos.
 2. **New Thorek and Rollo stories.** Matt is writing new ones for a game system he hasn't picked yet. When the text arrives, post them as `stories` vignettes at clean slugs (`/stories/thorek-duskworn/`, `/stories/rollo/`). If the old `convergence-*` slugs are reused instead, drop their redirects in `public/_redirects`. Add a series if they belong to a campaign.
@@ -33,6 +33,7 @@ Matt is posting again. Up next is an **Original D&D solo campaign** (ToEE on the
 - `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`, Tarot at the commit before its removal.
 
 ## Recently done
+- 12-16 — **Hommlet "Why Original D&D" written** by Matt, restructured and tightened by Claude, then Matt added a list of reasons.
 - 12-15/16 — **Affiliate setup live** (`4f6fe9a`): `/affiliate-disclosure/`, a footer link, Terms and Privacy updates, and `components/EbayLink.astro` (campaign ID, per-post customid, sponsored rel, tooltip). Each post using it still needs its own disclosure line.
 - 12-15/16 — **Drafts:** Journey to Hommlet, How to Solo the Old Modules. New OD&D tag (`odnd`, displayed "OD&D").
 - 12-15 — **Site cut to Shadowdark and Kal Arath** (`cc473eb`, `c81d2a3`, `b03414c`). Thorek, Rollo, Rolling Up Thorek, the Tarot post, both Appendix N posts, the Mausritter guide and the Three Hearts review removed, all 301'd. Borb's follow-up campaign dropped (`bdf97aa`).
@@ -47,4 +48,5 @@ Matt is posting again. Up next is an **Original D&D solo campaign** (ToEE on the
 - **`/reviews/` and `/guides/` are empty** but still in the nav. Hide them until they have posts? The Guides intro and the About page also still promise "Appendix N indexes".
 - **T0 citation:** the Greyhawk Grognard page wouldn't load, so the post names no author for T0. Add one if Matt wants.
 - **Borb's level 3 and AC 8 are Claude inferences.** Confirm them.
+- **Hommlet copy, three Claude readings to confirm:** teen-years Chainmail = WotC's 2001 game, while "give Chainmail a real shot" = the 1971 rules; "Druid's Handbook" = the 2e *Complete Druid's Handbook*; "I get to fill the gaps myself" is Claude's line.
 - **The homepage schema description says "tips, and vlogs"** before either exists. Trim it if December doesn't deliver.
