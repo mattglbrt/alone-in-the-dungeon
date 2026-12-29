@@ -1,5 +1,18 @@
 ---
-const links = [
+import { getPostsByType } from '../utils/collections';
+
+// Sections with no published posts drop out of the menu on their own, and come
+// back with their first post. No nav edit needed when Reviews or Guides fill up.
+const [reviews, guides, hobby] = await Promise.all(
+  (['review', 'guides', 'hobby'] as const).map(getPostsByType),
+);
+const hasPosts: Record<string, boolean> = {
+  '/reviews/': reviews.length > 0,
+  '/guides/': guides.length > 0,
+  '/hobby/': hobby.length > 0,
+};
+
+const allLinks = [
   { href: '/live-plays/', label: 'Live Plays', duration: '5.9s', delay: '-1.2s' },
   { href: '/stories/', label: 'Stories', duration: '5.1s', delay: '-2.8s' },
   {
@@ -22,6 +35,12 @@ const links = [
   },
   { href: '/search/', label: 'Search', duration: '5.3s', delay: '-2.2s' },
 ];
+
+const links = allLinks.map((l) =>
+  l.children
+    ? { ...l, children: l.children.filter((c) => hasPosts[c.href] ?? true) }
+    : l,
+).map((l) => (l.children?.length === 0 ? { ...l, children: undefined } : l));
 ---
 
 <header class="relative z-20 border-b border-void-700/80 bg-void-950/70 backdrop-blur-sm">

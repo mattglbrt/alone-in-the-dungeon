@@ -257,7 +257,7 @@ export const TYPE_DESCRIPTIONS: Record<PostType, string> = {
     'Curated stories drawn from actual play. The pure fiction the dice create.',
   hobby: 'Completed projects and step-by-step guides from the painting desk.',
   guides:
-    'Reading lists, Appendix N indexes, and reference guides for solo play.',
+    'How-tos, reading lists, and reference guides for solo play.',
 };
 
 export const GAME_TYPE_LABELS: Record<string, string> = {

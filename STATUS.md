@@ -18,7 +18,7 @@ Matt is posting again. Up next is an **Original D&D solo campaign** (ToEE on the
 2. **New Thorek and Rollo stories.** Matt is writing new ones for a game system he hasn't picked yet. When the text arrives, post them as `stories` vignettes at clean slugs (`/stories/thorek-duskworn/`, `/stories/rollo/`). If the old `convergence-*` slugs are reused instead, drop their redirects in `public/_redirects`. Add a series if they belong to a campaign.
 3. **Substack subscribe button.** It points at the Alone in the Dungeon publication and needs that URL from Matt (setup is on his Wed 12-16 planner). First issue Tue 19 Jan 2027.
 4. **When the first videos exist** (regular publishing from the week of Mon 4 Jan 2027):
-   - Hobby tips go in as `hobby` posts and the kit remake as a `guides` post, all `format: video`.
+   - **Hobby split (Matt, 12-29):** the daily hobby vlog lives on **The Hobbinomicon**, not here. AitD's Hobby section only takes hobby work tied to solo RPGs or TTRPGs (minis, terrain, props for a campaign), as `hobby` posts with `format: video` when there's a video. The kit remake goes in as a `guides` post, `format: video`.
    - KDM videos go in as live-play posts with `system: Kingdom Death: Monster`.
    - Decide then: a `/vlogs/` section, and whether Hobby moves to the top nav.
 5. **Shadowdark session 3** is still a frontmatter-only draft.
@@ -28,6 +28,7 @@ Matt is posting again. Up next is an **Original D&D solo campaign** (ToEE on the
 
 ## Notes
 - **Borb comes back as a different character.** Matt will reuse the name for a magic user in his upcoming campaign: "it wont be the same dude". The current `/characters/borb/` page is the one-shot dwarf witch. The new Borb needs a different slug (e.g. `borb-<campaign>`), or a decision to replace the old page.
+- **Content arcs are being rethought** (Matt, 12-29). Journey to Hommlet is on hold. Leave it a draft and don't chase the missing sections.
 - **Not decided:** the mix of solo to general content. Matt decides Sun 3 Jan 2027.
 - **Goal:** the first 100 subscribers on the YouTube channel, and the same on the KDM channel.
 - `draft: true` hides a post without deleting it. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`, Tarot at the commit before its removal.
