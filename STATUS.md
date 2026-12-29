@@ -21,6 +21,7 @@ Live and deployed, and **ready for content posting from Fri 1 Jan 2027**. The si
 ## Notes
 - **Substack:** https://aloneinthedungeon.substack.com, linked from `components/Subscribe.astro` and the footer. First issue Tue 19 Jan 2027.
 - **The nav hides Reviews, Guides and Hobby on its own** while they have no published posts (`components/Nav.astro`). Reviews and Guides are hidden now.
+- **Inheritance is gone for good** (Matt, 12-29): "i have a new idea for that story". It was removed 11-17 and `/series/inheritance/` 301s to `/series/`. The new take goes into the content-arcs rethink. If it reuses the slug, drop those redirects.
 - **Borb comes back as a different character** (a magic user in Matt's upcoming campaign: "it wont be the same dude"). He needs a new slug (e.g. `borb-<campaign>`) or a decision to replace `/characters/borb/`.
 - **Goal:** 100 subscribers on the YouTube channel, and the same on the KDM channel.
 - `draft: true` hides a post. Deleted posts can be recovered from git: Thorek and Rollo at `cc473eb^`, the rest at `c81d2a3^`.
