@@ -4,6 +4,30 @@ Append-only. **Newest entry first.**
 
 ---
 
+## 2026-12-29 — Jan 1 readiness: Substack button, video schema, nav cleanup; hobby split decided
+
+Commit `11d5ef7`, pushed (deploys).
+
+### What happened
+- **Handoff from the orchestrator (12-29)**, "Content posting starts jan 1". Each item addressed:
+  - *The Hommlet missing list:* delivered ("Adapting the module", board photo, "Getting to Hommlet"). Matt then put Hommlet on hold: "forget anout hommlet for now im thinking through the content arcs again".
+  - *Substack URL:* Matt gave it, https://aloneinthedungeon.substack.com. The Hobbinomicon's is https://hobbinomicon.substack.com, which belongs to that project, so it wasn't used here.
+  - *Video post types:* tested by building three temporary stub posts (hobby, guides, KDM live-play, all `format: video`), then deleted. All three render with the facade embed and the Video badge, appear in their listings, on the homepage and in RSS, and generate `/systems/kingdom-death-monster/`. Found: an unquoted `system: Kingdom Death: Monster` is invalid YAML and fails the build; it must be quoted.
+- **New `src/components/Subscribe.astro`**: a plain link to `/subscribe` at the end of every post (in `PostLayout.astro`), plus a "Newsletter" link in the footer. Not Substack's iframe embed, to protect PageSpeed. Claude wrote the box copy, so Matt can change it.
+- **VideoObject structured data** now adds `name`, `thumbnailUrl`, `uploadDate` and `embedUrl`, the fields Google requires.
+- **The nav hides Reviews, Guides and Hobby when they have no published posts**, worked out at build time. Reviews and Guides are hidden for now.
+- **"Appendix N indexes" removed** from the Guides intro, the About page, `TYPE_DESCRIPTIONS` and `llms.txt`, replaced with "How-tos, reading lists, and reference guides". "Vlogs" kept in the homepage and About copy because videos start the week of 4 Jan.
+
+### Decisions
+- **Hobby split (Matt):** "hobbinomicon is going to be the faily hobby vlog". AitD's Hobby section is "related to solo rpg or ttrpg specifically". Hobby videos don't cross-post here unless they're TTRPG-related.
+- **Content arcs being rethought**, and Hommlet is on hold as a draft.
+
+### Still open
+- Rewording the Hobby section description to fit the new scope: proposed, but Matt hasn't answered.
+- The content arcs (Matt).
+
+---
+
 ## 2026-12-16 (later) — Hommlet: "Why Original D&D" written and edited
 
 ### What happened
