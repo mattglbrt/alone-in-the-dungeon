@@ -4,6 +4,22 @@ Append-only. **Newest entry first.**
 
 ---
 
+## 2026-12-29 (later) — Loose ends cleared; site ready for content
+
+Commits: `c521b5e`, `3c698b3`, pushed.
+
+### What happened
+- **Hobby copy reworded** to fit the TTRPG-only scope (Matt: "yes"): "Minis, terrain, and props built for solo and tabletop RPG campaigns." Changed in `TYPE_DESCRIPTIONS`, `pages/hobby/index.astro` (meta and intro) and `llms.txt`.
+- **Substack:** Matt said "substack is set up now", so dashboard task "Set up Substack" was marked done.
+- **Inheritance:** Matt said "inheritance is gone i have a new idea for that story". The stale dashboard task ("AITD: site post organization… Inheritance campaign") was removed, and STATUS notes the new idea. The `/series/inheritance/` redirects stay.
+- **Live check** with curl: home, a session post and `/hobby/` return 200. The Substack subscribe link is present, Reviews and Guides are absent from the nav, the new Hobby copy is live, and aloneinthedungeon.substack.com returns 200.
+
+### Still open
+- The planner's Thu quick 6 (Hommlet sections and board photo) is stale because Hommlet is on hold. The orchestrator should drop it.
+- Everything else is content: the arcs, the first videos, the stories.
+
+---
+
 ## 2026-12-29 — Jan 1 readiness: Substack button, video schema, nav cleanup; hobby split decided
 
 Commit `11d5ef7`, pushed (deploys).

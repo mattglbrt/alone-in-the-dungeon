@@ -3,7 +3,7 @@
 ## Now
 Live and deployed, and **ready for content posting from Fri 1 Jan 2027**. The site is cut to Shadowdark and Kal Arath (Matt, 12-15): Kal Arath sessions 1–4, Shadowdark sessions 1–2, the Shadowdark essay, and all characters (six Shadowdark plus Borb). Every other post is deleted and 301'd.
 
-**Matt is rethinking the content arcs** (12-29). Journey to Hommlet and the OD&D campaign are on hold. The Substack subscribe box is live on every post, video post types are tested end to end, and eBay affiliate links are live.
+**There's no site work left; it's all content now** (checked live 12-29). **Matt is rethinking the content arcs** (12-29). Journey to Hommlet and the OD&D campaign are on hold. The Substack subscribe box is live on every post, video post types are tested end to end, and eBay affiliate links are live.
 
 ## Next (ranked)
 1. **Matt sets the content arcs.** Wait for his direction, then plan posts and series around it. The solo-vs-general mix was due for a decision on Sun 3 Jan 2027.
@@ -28,6 +28,7 @@ Live and deployed, and **ready for content posting from Fri 1 Jan 2027**. The si
 - **Reference:** Netlify site `1189528c-0e46-41fe-b567-01731cd8fea2`; pushing `main` deploys; there's no `netlify.toml`. Drafts show only under `npm run dev`. KDM channel: https://www.youtube.com/channel/UC8605grw5cw-xlThSBW304g.
 
 ## Recently done
+- 12-29 (later) — Substack marked done on the dashboard (Matt: "substack is set up now"). The stale Inheritance task was removed. Live site checked: subscribe links, hidden nav items and the new Hobby copy are all up.
 - 12-29 — **Ready for Jan 1** (`11d5ef7`): Substack subscribe box and footer link; VideoObject schema gets thumbnail, upload date and embed URL; the nav hides empty sections; the "Appendix N indexes" promise removed from Guides, About and llms.txt. All three video post types tested with stubs. Hobby description reworded for the TTRPG-only scope.
 - 12-16 — Hommlet "Why Original D&D" written (Matt) and edited.
 - 12-15/16 — Affiliate setup live (`4f6fe9a`): `/affiliate-disclosure/` and `EbayLink.astro`. Each post using it still needs its own disclosure line.
