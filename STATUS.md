@@ -27,12 +27,11 @@ Live and deployed, and **ready for content posting from Fri 1 Jan 2027**. The si
 - **Reference:** Netlify site `1189528c-0e46-41fe-b567-01731cd8fea2`; pushing `main` deploys; there's no `netlify.toml`. Drafts show only under `npm run dev`. KDM channel: https://www.youtube.com/channel/UC8605grw5cw-xlThSBW304g.
 
 ## Recently done
-- 12-29 — **Ready for Jan 1** (`11d5ef7`): Substack subscribe box and footer link; VideoObject schema gets thumbnail, upload date and embed URL; the nav hides empty sections; the "Appendix N indexes" promise removed from Guides, About and llms.txt. All three video post types tested with stubs.
+- 12-29 — **Ready for Jan 1** (`11d5ef7`): Substack subscribe box and footer link; VideoObject schema gets thumbnail, upload date and embed URL; the nav hides empty sections; the "Appendix N indexes" promise removed from Guides, About and llms.txt. All three video post types tested with stubs. Hobby description reworded for the TTRPG-only scope.
 - 12-16 — Hommlet "Why Original D&D" written (Matt) and edited.
 - 12-15/16 — Affiliate setup live (`4f6fe9a`): `/affiliate-disclosure/` and `EbayLink.astro`. Each post using it still needs its own disclosure line.
 - 12-15 — Site cut to Shadowdark and Kal Arath (`cc473eb`, `c81d2a3`, `b03414c`).
 
 ## Open questions
-- **Hobby section description** still reads "Completed projects and step-by-step guides from the painting desk." (`utils/collections.ts`). Change it to fit the TTRPG-only hobby scope, e.g. "Minis, terrain, and props built for solo and tabletop RPG campaigns."? Matt hasn't answered.
 - **Borb's level 3 and AC 8 are Claude inferences.** Confirm them.
 - **Hommlet, if it comes back:** there's no T0 author citation (the Greyhawk Grognard page didn't load), and three of Claude's readings in the copy need confirming (Chainmail 2001 vs 1971, the *Complete Druid's Handbook*, "I get to fill the gaps myself").

@@ -255,7 +255,7 @@ export const TYPE_DESCRIPTIONS: Record<PostType, string> = {
     'Honest takes on games, books, and hobby products from a solo perspective.',
   stories:
     'Curated stories drawn from actual play. The pure fiction the dice create.',
-  hobby: 'Completed projects and step-by-step guides from the painting desk.',
+  hobby: 'Minis, terrain, and props built for solo and tabletop RPG campaigns.',
   guides:
     'How-tos, reading lists, and reference guides for solo play.',
 };

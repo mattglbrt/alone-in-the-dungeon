@@ -37,7 +37,7 @@ export const GET: APIRoute = async () => {
     'wargames and solo roleplaying games. It also covers tabletop RPGs and the',
     'miniatures hobby in general. It publishes written live-play session reports from',
     'ongoing solo campaigns, narrative stories drawn from actual play, reviews of',
-    'games and books, hobby posts from the painting desk, and reference guides',
+    'games and books, hobby posts on minis and terrain for RPG campaigns, and reference guides',
     'for solo play. Campaigns run as series, each a numbered run of',
     'sessions played and written up as they happen. Written by Matt Gilbert.',
     '',
